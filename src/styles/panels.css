@@ -1,0 +1,457 @@
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr 1fr 1.03fr;
+  gap: 12px;
+  align-items: start;
+  margin-bottom: 25px;
+}
+.dashboard-grid > div {
+  min-width: 0;
+  height: 100%;
+}
+.dashboard-panel {
+  height: 100%;
+  position: relative;
+  isolation: isolate;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: linear-gradient(145deg, #09182ae3, #040b16e6);
+  overflow: hidden;
+  padding: 20px 18px;
+  min-width: 0;
+}
+.compact-heading {
+  margin-bottom: 22px;
+}
+.compact-heading .eyebrow {
+  font-size: 7px;
+  letter-spacing: 2px;
+  gap: 7px;
+}
+.compact-heading .eyebrow > span {
+  display: none;
+}
+.compact-heading h2 {
+  font-size: 19px;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-top: 9px;
+}
+.compact-heading .section-description {
+  font-size: 10px;
+  line-height: 1.7;
+  margin-top: 7px;
+}
+.capabilities-panel {
+  padding-left: 16px;
+  padding-right: 16px;
+  background:
+    radial-gradient(ellipse at 45% 50%, #0b366057, transparent 60%),
+    linear-gradient(145deg, #09182ae3, #040b16e6);
+}
+.capability-map {
+  position: relative;
+  aspect-ratio: 400/280;
+  margin: 14px -5px 3px;
+}
+.capability-map > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: #2c6dad4d;
+  stroke-width: 1;
+}
+.capability-map > svg ellipse:nth-child(2) {
+  stroke-dasharray: 3 7;
+  stroke: #2090d24d;
+}
+.capability-map > svg path {
+  stroke: #317bc237;
+  stroke-dasharray: 2 5;
+}
+.capability-core {
+  position: absolute;
+  left: 50%;
+  top: 51%;
+  transform: translate(-50%, -50%);
+  width: 69px;
+  height: 69px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #2578ed;
+  border-radius: 50%;
+  background: radial-gradient(circle, #092750, #061428);
+  box-shadow:
+    0 0 0 7px #168bff0d,
+    0 0 0 15px #168bff08,
+    0 0 28px #246dff40;
+}
+.capability-core .monogram {
+  font-size: 32px;
+}
+.capability-node {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  transform: translate(-50%, -50%);
+  border: 0;
+  background: none;
+  padding: 4px;
+  color: #b8cde7;
+}
+.capability-node > span {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #4876a575;
+  border-radius: 50%;
+  background: #07182c;
+  color: var(--accent);
+  transition:
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+.capability-node b {
+  font-size: 8px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.capability-node.selected > span,
+.capability-node:hover > span {
+  border-color: var(--accent);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.node-0 {
+  left: 22%;
+  top: 21%;
+}
+.node-1 {
+  left: 72%;
+  top: 18%;
+}
+.node-2 {
+  left: 85%;
+  top: 55%;
+}
+.node-3 {
+  left: 60%;
+  top: 87%;
+}
+.node-4 {
+  left: 17%;
+  top: 77%;
+}
+.skill-detail {
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  min-height: 105px;
+}
+.skill-detail p {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #a3bad4;
+}
+.skill-detail .tags {
+  margin-top: 8px;
+}
+.skill-detail .tags > span {
+  font-size: 8px;
+}
+.capability-mobile {
+  display: none;
+}
+.journey-timeline {
+  position: relative;
+  padding-left: 16px;
+  margin-top: 28px;
+}
+.timeline-progress {
+  position: absolute;
+  left: 0;
+  top: 3px;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(#459bf9, #245fc88c, transparent);
+  transform-origin: top;
+}
+.education-entry {
+  position: relative;
+}
+.timeline-dot {
+  position: absolute;
+  left: -20px;
+  top: 3px;
+  width: 9px;
+  height: 9px;
+  border: 2px solid #67b3ff;
+  border-radius: 50%;
+  background: #075ab7;
+  box-shadow: 0 0 0 4px #268cff16;
+}
+.timeline-period {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: #5dabf8;
+  margin-bottom: 16px;
+}
+.education-icon {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  color: #a7cdfb;
+  font-size: 11px;
+  margin-bottom: 11px;
+}
+.education-entry h3 {
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 500;
+  letter-spacing: -0.1px;
+}
+.education-program {
+  font-size: 10px;
+  color: #9dc1ee;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+.education-description {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #97aec9;
+  margin-top: 12px;
+}
+.education-location {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 9px;
+  color: #8eabcb;
+  margin-top: 15px;
+}
+.journey-next {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 15px 0 0;
+  margin-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 10px;
+  color: #96bff0;
+  line-height: 1.6;
+}
+.journey-next > svg {
+  color: #4ca6ff;
+}
+.github-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 27px;
+}
+.github-identity strong {
+  font-size: 11px;
+  font-weight: 500;
+}
+.github-identity p {
+  font-size: 8px;
+  color: #809cbc;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  margin-top: 4px;
+}
+.github-identity > svg {
+  color: #d6e6ff;
+}
+.git-branches {
+  margin: 15px 0 10px;
+  position: relative;
+}
+.git-branches svg {
+  width: 100%;
+  height: auto;
+  fill: #103e79;
+  stroke: #2d8ef0;
+  stroke-width: 1;
+}
+.git-branches svg path {
+  stroke: #315d9f;
+  fill: none;
+}
+.github-note {
+  font-size: 9px;
+  color: #829ebb;
+  line-height: 1.7;
+  margin-bottom: 13px;
+}
+.repository-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+.repository-list li {
+  border-bottom: 1px solid var(--border);
+}
+.repository-list a,
+.repository-list .disabled-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 0;
+}
+.repository-list strong {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+}
+.repository-list span {
+  display: block;
+  font-size: 8px;
+  color: #8da8c8;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.repository-list svg {
+  color: #61a7e7;
+}
+.repository-list a > svg:last-child {
+  margin-left: auto;
+}
+.repository-list a:hover strong {
+  color: #6bbeff;
+}
+.github-profile-link {
+  margin-top: 18px;
+  font-size: 9px;
+  gap: 5px;
+}
+.contact-panel {
+  background:
+    radial-gradient(ellipse at 100% 80%, #07316a44, transparent), #061121;
+  position: relative;
+}
+.contact-panel > .eyebrow {
+  font-size: 7px;
+  letter-spacing: 2px;
+}
+.contact-panel h2 {
+  font-size: 32px;
+  line-height: 1.05;
+  letter-spacing: -1.3px;
+  margin: 13px 0 14px;
+  max-width: 270px;
+}
+.contact-text {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #b2c6e1;
+}
+.contact-panel > .status-badge {
+  margin-top: 16px;
+  font-size: 8px;
+}
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 17px;
+}
+.contact-actions .button {
+  font-size: 10px;
+  min-height: 38px;
+  padding: 0 12px;
+}
+.contact-email {
+  display: block;
+  font-size: 9px;
+  color: #8fbeef;
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+.contact-panel .social-links {
+  margin-top: 12px;
+}
+.contact-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 9px;
+  color: #99b8db;
+  margin: 8px 0 16px;
+}
+.contact-skyline {
+  position: absolute;
+  inset: auto -20px 30px;
+  z-index: -1;
+  opacity: 0.32;
+  pointer-events: none;
+}
+.contact-skyline svg {
+  display: block;
+  width: 100%;
+  fill: #102d50;
+  stroke: #2970a9;
+  stroke-width: 0.5;
+}
+.contact-skyline .skyline-line {
+  fill: none;
+  stroke: #70aef1;
+  stroke-width: 3;
+  opacity: 0.35;
+}
+.contact-form-details {
+  border-top: 1px solid var(--border);
+  margin-top: 15px;
+}
+.contact-form-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 9px;
+  color: #a6c7e9;
+  gap: 8px;
+  padding: 13px 0 0;
+  min-height: 38px;
+}
+.contact-form-details form {
+  margin-top: 16px;
+}
+.contact-form-details label {
+  display: flex;
+  flex-direction: column;
+  font-size: 10px;
+  gap: 7px;
+  color: #b5cbe4;
+  margin-bottom: 13px;
+}
+.contact-form-details input,
+.contact-form-details textarea {
+  min-width: 0;
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #325372;
+  background: #050f20;
+  color: white;
+  border-radius: 5px;
+  resize: vertical;
+  font-size: 12px;
+}
+.form-notice,
+.form-status {
+  font-size: 9px;
+  color: #99badb;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+.form-status:empty {
+  display: none;
+}
+.contact-form-details form > .button {
+  font-size: 10px;
+  min-height: 40px;
+}

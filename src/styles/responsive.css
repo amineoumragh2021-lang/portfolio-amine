@@ -1,0 +1,1750 @@
+@media (min-width: 1700px) {
+  .page-width {
+    margin-right: auto;
+    margin-left: auto;
+    width: calc(100% - 150px);
+  }
+  .header-inner {
+    max-width: 1720px;
+    margin: 0 auto;
+    width: calc(100% - 150px);
+  }
+  .hero-grid {
+    min-height: 620px;
+  }
+  .hero-portrait {
+    height: 570px;
+  }
+  .hero-copy h1 {
+    font-size: 76px;
+  }
+  .hero-intro {
+    font-size: 14px;
+    max-width: 440px;
+  }
+  .hero-identity {
+    font-size: 15px;
+    max-width: 460px;
+  }
+  .hero-ctas .button {
+    font-size: 12px;
+  }
+  .case-title h3 {
+    font-size: 37px;
+  }
+  .case-compact .case-title h3 {
+    font-size: 29px;
+  }
+  .case-description {
+    font-size: 13px;
+  }
+  .case-compact .case-description {
+    font-size: 12px;
+  }
+  .case-facts dd,
+  .case-compact .case-facts dd {
+    font-size: 10px;
+  }
+  .dashboard-panel {
+    padding: 24px;
+  }
+  .compact-heading h2 {
+    font-size: 23px;
+  }
+  .education-description,
+  .contact-text {
+    font-size: 12px;
+  }
+  .contact-panel h2 {
+    font-size: 40px;
+  }
+  .skill-detail p {
+    font-size: 12px;
+  }
+  .technology-strip {
+    padding-left: max(75px, calc((100vw - 1720px) / 2));
+  }
+}
+@media (max-width: 1300px) {
+  .header-availability {
+    display: none;
+  }
+  .header-actions {
+    margin-left: 0;
+  }
+  .hero-copy h1 {
+    font-size: 50px;
+    letter-spacing: -2.3px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.25fr 1fr 0.85fr;
+  }
+  .hero-ctas {
+    gap: 8px;
+  }
+  .hero-ctas .button {
+    font-size: 10px;
+    padding: 0 12px;
+    min-height: 41px;
+  }
+  .hero-identity {
+    font-size: 12px;
+  }
+  .hero-intro {
+    font-size: 11px;
+  }
+  .hero-portrait {
+    height: 450px;
+  }
+  .identity-panel {
+    width: 95%;
+    padding: 14px;
+  }
+  .identity-name {
+    font-size: 18px;
+  }
+  .orb-label {
+    font-size: 8px;
+    padding: 4px 7px 4px 4px;
+    gap: 5px;
+  }
+  .orb-icon {
+    width: 31px;
+    height: 31px;
+  }
+  .orb-icon svg {
+    width: 19px;
+  }
+  .orb-caption {
+    font-size: 5px;
+    letter-spacing: 1.4px;
+  }
+  .dashboard-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dashboard-panel {
+    padding: 24px;
+  }
+  .capability-map {
+    max-width: 370px;
+    margin: 0 auto;
+  }
+  .skill-detail {
+    min-height: 85px;
+  }
+  .compact-heading h2 {
+    font-size: 24px;
+  }
+  .compact-heading .eyebrow {
+    font-size: 8px;
+  }
+  .education-entry h3 {
+    font-size: 16px;
+  }
+  .education-program,
+  .education-description {
+    font-size: 12px;
+  }
+  .github-identity strong {
+    font-size: 14px;
+  }
+  .github-identity p {
+    font-size: 11px;
+  }
+  .git-branches {
+    max-width: 330px;
+  }
+  .repository-list strong {
+    font-size: 12px;
+  }
+  .repository-list span {
+    font-size: 10px;
+  }
+  .github-note {
+    font-size: 11px;
+  }
+  .github-profile-link {
+    font-size: 12px;
+  }
+  .contact-text {
+    font-size: 12px;
+  }
+  .contact-panel h2 {
+    font-size: 37px;
+    max-width: 300px;
+  }
+  .contact-email {
+    font-size: 12px;
+  }
+  .contact-panel > .status-badge {
+    font-size: 10px;
+  }
+  .contact-actions .button {
+    font-size: 12px;
+    min-height: 43px;
+    padding: 0 17px;
+  }
+  .contact-form-details > summary {
+    font-size: 11px;
+  }
+  .contact-location {
+    font-size: 11px;
+  }
+  .projects-layout {
+    grid-template-columns: 1.05fr 1fr;
+  }
+  .case-featured {
+    padding: 20px;
+  }
+  .case-compact {
+    padding: 17px;
+    gap: 0 13px;
+  }
+  .case-title h3 {
+    font-size: 29px;
+  }
+  .case-compact .case-title h3 {
+    font-size: 21px;
+  }
+  .case-compact .project-symbol {
+    display: none;
+  }
+  .case-compact .case-visual > a {
+    aspect-ratio: 0.9;
+  }
+  .case-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .case-facts > div:first-child {
+    grid-column: 1/-1;
+  }
+  .case-facts > div:nth-child(2) {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .case-compact .case-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .case-compact .case-facts > div:first-child {
+    display: none;
+  }
+  .featured-badge {
+    margin-left: 0;
+  }
+  .case-featured .case-description {
+    font-size: 12px;
+  }
+  .case-featured .case-visual {
+    margin: 28px 0;
+  }
+  .case-featured .case-visual > a {
+    aspect-ratio: 1.35;
+  }
+  .case-featured .case-visual img {
+    object-position: 66% center;
+  }
+  .architecture-flow {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 9px;
+  }
+  .architecture-flow li {
+    font-size: 9px;
+  }
+}
+@media (max-width: 1050px) {
+  .page-width {
+    width: calc(100% - 60px);
+    margin: 0 auto;
+  }
+  .header-inner {
+    margin: 0 30px;
+    gap: 16px;
+  }
+  .side-rail {
+    display: none;
+  }
+  .brand {
+    font-size: 12px;
+    gap: 12px;
+  }
+  .floating-nav > a {
+    padding: 8px 12px;
+    font-size: 10px;
+  }
+  .floating-nav {
+    gap: 0;
+  }
+  .hero-section {
+    min-height: 740px;
+    padding-top: 85px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.2fr 1fr 0.85fr;
+    min-height: 570px;
+    padding: 45px 0 40px;
+  }
+  .hero-copy h1 {
+    font-size: 46px;
+    letter-spacing: -2.3px;
+  }
+  .hero-copy > .eyebrow {
+    font-size: 7px;
+    letter-spacing: 2.8px;
+  }
+  .hero-intro {
+    font-size: 12px;
+    max-width: 325px;
+  }
+  .hero-identity {
+    font-size: 12px;
+    max-width: 330px;
+  }
+  .hero-ctas {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .hero-ctas .button {
+    min-height: 42px;
+    font-size: 11px;
+    padding: 0 16px;
+  }
+  .hero-meta {
+    gap: 12px;
+    font-size: 9px;
+  }
+  .hero-portrait {
+    height: 440px;
+    margin-left: 0;
+  }
+  .orbital-system {
+    width: 122%;
+    transform: translateX(-3%);
+  }
+  .orb-label-4 {
+    left: 0;
+  }
+  .orb-label-1 {
+    right: 0;
+  }
+  .orb-label-2 {
+    right: 0;
+  }
+  .orb-core {
+    width: 74px;
+    height: 74px;
+  }
+  .orb-core p {
+    font-size: 7px;
+  }
+  .orb-core > span {
+    font-size: 10px;
+  }
+  .handwritten {
+    font-size: 16px;
+    right: -2px;
+  }
+  .identity-panel {
+    right: 0;
+    width: 100%;
+    bottom: 0;
+    transform: rotate(-2deg);
+    padding: 12px;
+  }
+  .identity-panel > .status-badge {
+    font-size: 6px;
+  }
+  .identity-panel blockquote {
+    font-size: 7px;
+  }
+  .identity-panel > .eyebrow {
+    font-size: 5px;
+  }
+  .identity-panel > span:not(.status-badge) {
+    font-size: 8px;
+  }
+  .technology-strip {
+    padding: 18px 30px;
+  }
+  .technology-strip > .eyebrow {
+    width: 90px;
+  }
+  .hero-bottom {
+    padding: 17px 0;
+    font-size: 7px;
+  }
+  .work-section {
+    padding: 32px 0 25px;
+  }
+  .dashboard-grid {
+    margin-bottom: 25px;
+  }
+  .site-footer {
+    padding: 20px 0;
+  }
+  .site-footer > p {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+  .case-compact {
+    grid-template-columns: 1fr 0.8fr;
+  }
+  .case-compact .case-title h3 {
+    font-size: 20px;
+  }
+  .case-compact .case-tagline {
+    font-size: 9px;
+  }
+  .case-category {
+    gap: 6px;
+  }
+  .case-compact .case-description {
+    font-size: 9px;
+  }
+  .case-facts dd,
+  .case-compact .case-facts dd {
+    font-size: 9px;
+  }
+  .project-links {
+    flex-wrap: wrap;
+  }
+  .project-links .text-link {
+    font-size: 9px;
+  }
+}
+@media (max-width: 900px) {
+  .header-inner {
+    gap: 14px;
+  }
+  .brand {
+    font-size: 13px;
+  }
+  .floating-nav {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 30px;
+    right: 30px;
+    border-radius: 12px;
+    background: #071526f5;
+    padding: 14px;
+    box-shadow: 0 20px 40px #0008;
+  }
+  .floating-nav.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 3px;
+  }
+  .floating-nav > a {
+    font-size: 14px;
+    padding: 13px 16px;
+    border-radius: 6px;
+  }
+  .nav-active {
+    border-radius: 6px;
+  }
+  .nav-beacon {
+    display: none;
+  }
+  .mobile-nav-extra {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border-top: 1px solid var(--border);
+    padding: 18px 16px 5px;
+    margin-top: 6px;
+  }
+  .mobile-nav-extra .status-badge {
+    font-size: 11px;
+  }
+  .mobile-nav-extra .button {
+    align-self: flex-start;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  .header-actions {
+    margin-left: auto;
+  }
+  .site-header {
+    padding-top: 12px;
+  }
+  .header-actions > .button {
+    font-size: 11px;
+    min-height: 39px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 0 15px;
+    padding: 35px 0 30px;
+    min-height: auto;
+  }
+  .hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: start;
+    padding-top: 15px;
+  }
+  .hero-copy h1 {
+    font-size: 47px;
+  }
+  .hero-intro {
+    max-width: 370px;
+  }
+  .hero-portrait {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+    height: 530px;
+    margin-left: 15px;
+  }
+  .orbital-system {
+    grid-column: 1;
+    grid-row: 2;
+    width: 75%;
+    max-width: 300px;
+    transform: none;
+    margin: 0;
+    justify-self: start;
+    margin-left: 30px;
+  }
+  .orb-label {
+    font-size: 7px;
+  }
+  .orb-label-0 {
+    top: 9%;
+    left: 0;
+  }
+  .orb-label-1 {
+    top: 10%;
+    right: -8%;
+  }
+  .orb-label-2 {
+    right: -12%;
+  }
+  .orb-label-4 {
+    left: -8%;
+  }
+  .orb-icon {
+    width: 27px;
+    height: 27px;
+  }
+  .orb-icon svg {
+    width: 17px;
+  }
+  .orb-core {
+    width: 58px;
+    height: 58px;
+  }
+  .orb-core p {
+    font-size: 6px;
+    letter-spacing: 1.5px;
+  }
+  .orb-core > span {
+    font-size: 8px;
+    margin-bottom: 3px;
+  }
+  .orb-caption {
+    font-size: 5px;
+    letter-spacing: 0.6px;
+  }
+  .identity-panel {
+    width: 90%;
+    padding: 19px;
+    bottom: 0;
+  }
+  .identity-name {
+    font-size: 25px;
+    max-width: 180px;
+  }
+  .identity-panel > .eyebrow {
+    font-size: 7px;
+  }
+  .identity-panel > span:not(.status-badge) {
+    font-size: 11px;
+  }
+  .identity-panel > .status-badge {
+    font-size: 8px;
+  }
+  .identity-panel blockquote {
+    font-size: 9px;
+  }
+  .hero-ctas {
+    flex-direction: row;
+  }
+  .hero-identity {
+    font-size: 13px;
+  }
+  .hero-intro {
+    font-size: 12px;
+  }
+  .hero-bottom > span {
+    max-width: 420px;
+    line-height: 1.7;
+  }
+  .projects-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+  .featured-wrapper {
+    grid-column: 1/-1;
+    grid-row: auto;
+  }
+  .case-featured {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 0 25px;
+  }
+  .case-featured .case-intro {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .case-featured .case-visual {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 5px 0 15px;
+    align-self: center;
+  }
+  .case-featured .case-visual > a {
+    aspect-ratio: 1.4;
+  }
+  .architecture-flow {
+    grid-column: 2;
+    align-self: end;
+  }
+  .case-featured .case-facts {
+    grid-column: 1/-1;
+    margin-top: 20px;
+    grid-template-columns: 0.8fr 1fr 1fr;
+  }
+  .case-featured .case-facts > div:first-child {
+    grid-column: auto;
+  }
+  .case-featured .case-facts > div:nth-child(2) {
+    border-left: 1px solid var(--border);
+    padding-left: 12px;
+  }
+  .case-featured .case-bottom {
+    grid-column: 1/-1;
+  }
+  .case-compact {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  .case-compact .case-visual {
+    margin: 20px 0 0;
+  }
+  .case-compact .case-visual > a {
+    aspect-ratio: 1.6;
+  }
+  .case-compact .case-facts {
+    grid-template-columns: 1fr 1fr;
+    grid-column: 1;
+  }
+  .case-compact .case-title h3 {
+    font-size: 27px;
+  }
+  .case-compact .project-symbol {
+    display: grid;
+    width: 33px;
+    height: 33px;
+  }
+  .case-compact .case-description {
+    font-size: 11px;
+  }
+  .case-compact .case-tagline {
+    font-size: 11px;
+  }
+  .case-compact .case-category .eyebrow {
+    font-size: 7px;
+  }
+  .case-compact .case-details > summary {
+    font-size: 10px;
+  }
+  .project-links .text-link {
+    font-size: 10px;
+  }
+  .dashboard-grid {
+    gap: 15px;
+  }
+  .site-footer nav {
+    gap: 14px;
+  }
+}
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 92px;
+  }
+  .page-width {
+    width: calc(100% - 40px);
+  }
+  .header-inner {
+    margin: 0 20px;
+  }
+  .floating-nav {
+    left: 20px;
+    right: 20px;
+  }
+  .hero-section {
+    min-height: 0;
+    padding-top: 90px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 20px;
+    padding-top: 25px;
+    padding-bottom: 20px;
+  }
+  .hero-copy h1 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+  .hero-copy > .eyebrow {
+    font-size: 7px;
+    letter-spacing: 2.4px;
+  }
+  .hero-identity,
+  .hero-intro {
+    font-size: 12px;
+  }
+  .hero-ctas {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 20px;
+  }
+  .hero-portrait {
+    height: 480px;
+    grid-row: 1 / span 2;
+    margin-left: 8px;
+  }
+  .orbital-system {
+    width: 78%;
+    margin-left: 30px;
+    margin-top: -5px;
+  }
+  .neural-canvas {
+    display: none;
+  }
+  .orb-label {
+    font-size: 7px;
+  }
+  .identity-panel {
+    width: 100%;
+    right: 0;
+    padding: 15px;
+  }
+  .identity-name {
+    font-size: 22px;
+  }
+  .identity-panel > .eyebrow {
+    font-size: 6px;
+  }
+  .identity-panel > span:not(.status-badge) {
+    font-size: 9px;
+  }
+  .identity-panel > .status-badge {
+    font-size: 7px;
+  }
+  .identity-panel blockquote {
+    font-size: 8px;
+  }
+  .hero-bottom {
+    padding: 15px 0;
+    gap: 15px;
+  }
+  .hero-bottom > span {
+    max-width: 330px;
+    font-size: 7px;
+  }
+  .hero-bottom a {
+    font-size: 7px;
+    white-space: nowrap;
+    letter-spacing: 0.3px;
+  }
+  .technology-strip {
+    padding: 19px 20px;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  .technology-strip > .eyebrow {
+    width: 80px;
+    font-size: 7px;
+  }
+  .technology-window {
+    mask-image: none;
+  }
+  .technology-track {
+    width: auto;
+    display: block;
+    animation: none;
+  }
+  .technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 22px;
+    padding: 0;
+  }
+  .technology-list[aria-hidden] {
+    display: none;
+  }
+  .technology-list li {
+    font-size: 10px;
+    gap: 7px;
+  }
+  .technology-list svg {
+    width: 20px;
+    height: 20px;
+  }
+  .work-section {
+    padding: 30px 0 24px;
+  }
+  .section-heading h2 {
+    font-size: 27px;
+  }
+  .section-description {
+    font-size: 11px;
+  }
+  .case-title h3 {
+    font-size: 30px;
+  }
+  .case-featured {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 22px;
+  }
+  .case-featured .case-intro,
+  .case-featured .case-visual,
+  .case-featured .case-facts,
+  .case-featured .case-bottom {
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .case-featured .case-visual {
+    margin: 23px 0 14px;
+  }
+  .case-featured .case-visual > a {
+    aspect-ratio: 1672/941;
+  }
+  .architecture-flow {
+    grid-column: auto;
+    justify-content: space-between;
+  }
+  .case-featured .case-facts {
+    margin-top: 0;
+  }
+  .case-description {
+    max-width: none;
+  }
+  .case-featured .case-title h3 {
+    font-size: 33px;
+  }
+  .case-compact .case-title h3 {
+    font-size: 23px;
+  }
+  .case-compact .project-symbol {
+    display: none;
+  }
+  .case-compact {
+    padding: 17px;
+  }
+  .case-compact .case-category .eyebrow {
+    font-size: 6px;
+  }
+  .case-compact .case-description {
+    font-size: 10px;
+  }
+  .case-compact .case-facts dd {
+    font-size: 9px;
+  }
+  .case-compact .case-facts {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .case-compact .case-facts > div {
+    border: 0;
+    padding: 0;
+  }
+  .case-compact .case-facts > div:first-child {
+    display: block;
+  }
+  .case-compact .case-facts dt {
+    margin-bottom: 3px;
+  }
+  .dashboard-panel {
+    padding: 22px 18px;
+  }
+  .dashboard-grid {
+    gap: 12px;
+  }
+  .compact-heading h2 {
+    font-size: 21px;
+  }
+  .compact-heading .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.7px;
+  }
+  .capability-desktop {
+    display: none;
+  }
+  .capability-mobile {
+    display: block;
+    margin-top: 20px;
+  }
+  .skill-accordion {
+    border-bottom: 1px solid var(--border);
+  }
+  .skill-accordion summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 55px;
+    font-size: 12px;
+  }
+  .skill-accordion summary > svg:first-child {
+    color: var(--accent);
+  }
+  .skill-accordion summary > svg:last-child {
+    margin-left: auto;
+    color: #9ab8dc;
+  }
+  .skill-accordion p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #a9c1df;
+    margin: 0 0 10px;
+  }
+  .skill-accordion ul {
+    list-style: none;
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 0 0 15px;
+    padding: 0;
+  }
+  .skill-accordion li {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 5px 7px;
+    font-size: 10px;
+    color: #c7dcf7;
+    background: #0b2138;
+  }
+  .education-entry h3 {
+    font-size: 14px;
+  }
+  .education-description,
+  .education-program {
+    font-size: 11px;
+  }
+  .education-location {
+    font-size: 10px;
+  }
+  .contact-panel h2 {
+    font-size: 34px;
+  }
+  .contact-text {
+    font-size: 11px;
+  }
+  .contact-panel > .status-badge {
+    font-size: 8px;
+  }
+  .contact-email {
+    font-size: 10px;
+  }
+  .contact-actions {
+    gap: 9px;
+  }
+  .contact-actions .button {
+    font-size: 11px;
+    padding: 0 13px;
+  }
+  .contact-form-details > summary {
+    font-size: 10px;
+  }
+  .github-identity strong {
+    font-size: 12px;
+  }
+  .github-identity p {
+    font-size: 9px;
+  }
+  .repository-list strong {
+    font-size: 11px;
+  }
+  .repository-list span {
+    font-size: 9px;
+  }
+  .github-note {
+    font-size: 10px;
+  }
+  .github-profile-link {
+    font-size: 10px;
+  }
+  .site-footer {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+  .site-footer > p {
+    max-width: 240px;
+    font-size: 9px;
+  }
+  .site-footer nav {
+    margin-left: auto;
+  }
+  .back-to-top {
+    margin-left: auto;
+  }
+}
+@media (max-width: 560px) {
+  .site-header {
+    padding: 12px 0 20px;
+  }
+  .brand {
+    font-size: 12px;
+    gap: 12px;
+  }
+  .monogram {
+    font-size: 31px;
+  }
+  .header-actions {
+    gap: 8px;
+  }
+  .header-actions > .button {
+    font-size: 9px;
+    padding: 0 9px;
+    gap: 6px;
+    min-height: 38px;
+  }
+  .header-actions > .button svg {
+    width: 13px;
+  }
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+  .menu-toggle svg {
+    width: 21px;
+  }
+  .hero-section {
+    padding-top: 85px;
+  }
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-top: 20px;
+  }
+  .hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 0;
+  }
+  .hero-copy > .eyebrow {
+    font-size: 8px;
+    letter-spacing: 2.7px;
+    margin-bottom: 16px;
+  }
+  .hero-copy h1 {
+    font-size: clamp(43px, 10.4vw, 57px);
+    letter-spacing: -2.2px;
+    line-height: 1.035;
+  }
+  .hero-copy h1 > span {
+    white-space: normal;
+  }
+  .hero-identity {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 18px;
+    max-width: 390px;
+  }
+  .hero-intro {
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 450px;
+  }
+  .hero-ctas {
+    flex-direction: row;
+    gap: 9px;
+    align-items: stretch;
+    margin-top: 21px;
+  }
+  .hero-ctas .button {
+    font-size: 10px;
+    padding: 0 12px;
+    gap: 8px;
+    min-height: 44px;
+  }
+  .hero-ctas .button svg {
+    width: 15px;
+  }
+  .hero-meta {
+    font-size: 10px;
+    gap: 19px;
+    margin-top: 18px;
+  }
+  .hero-portrait {
+    grid-column: 1;
+    grid-row: 2;
+    height: 355px;
+    width: 76%;
+    max-width: 330px;
+    justify-self: end;
+    margin: 32px 4px 0 0;
+  }
+  .portrait-photo {
+    object-position: 50% 25%;
+    mask-image: linear-gradient(
+      0deg,
+      transparent,
+      black 22%,
+      black 94%,
+      transparent
+    );
+  }
+  .portrait-arch {
+    inset: -8px -5px 0;
+  }
+  .hero-portrait:after {
+    opacity: 0.45;
+  }
+  .identity-panel {
+    width: 75%;
+    right: 0;
+    bottom: 0;
+    padding: 15px;
+  }
+  .identity-name {
+    font-size: 22px;
+    max-width: 160px;
+  }
+  .identity-panel > .eyebrow {
+    font-size: 6px;
+    margin-bottom: 10px;
+    letter-spacing: 1.5px;
+  }
+  .identity-panel > span:not(.status-badge) {
+    font-size: 9px;
+  }
+  .identity-panel > .status-badge {
+    font-size: 7px;
+  }
+  .identity-panel blockquote {
+    font-size: 8px;
+    line-height: 1.6;
+  }
+  .orbital-system {
+    grid-column: 1;
+    grid-row: 2;
+    width: 50%;
+    max-width: 220px;
+    justify-self: start;
+    align-self: end;
+    z-index: 4;
+    margin: 0 0 32px -8px;
+    transform: none;
+    pointer-events: none;
+  }
+  .orb-label {
+    font-size: 6px;
+    gap: 3px;
+    padding: 3px 5px 3px 3px;
+    border-radius: 5px;
+  }
+  .orb-icon {
+    width: 23px;
+    height: 23px;
+  }
+  .orb-icon svg {
+    width: 14px;
+    height: 14px;
+  }
+  .orb-label-0 {
+    left: 0;
+    top: 9%;
+  }
+  .orb-label-1 {
+    right: -1%;
+    top: 14%;
+  }
+  .orb-label-2 {
+    right: -2%;
+    top: 55%;
+  }
+  .orb-label-4 {
+    left: 0;
+    top: 52%;
+    padding: 3px 3px 3px 5px;
+  }
+  .orb-label-3 {
+    left: 40%;
+    bottom: 12%;
+  }
+  .orb-core {
+    width: 49px;
+    height: 49px;
+  }
+  .orb-core > span {
+    font-size: 6px;
+    margin-bottom: 3px;
+  }
+  .orb-core p {
+    font-size: 5px;
+    letter-spacing: 1px;
+  }
+  .orb-caption {
+    font-size: 4px;
+    letter-spacing: 0.3px;
+    bottom: -2%;
+  }
+  .handwritten {
+    right: 8px;
+    top: 10px;
+    font-size: 17px;
+  }
+  .hero-bottom > span {
+    font-size: 6px;
+    max-width: 210px;
+  }
+  .hero-bottom a {
+    font-size: 6px;
+  }
+  .technology-strip {
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+  }
+  .technology-strip > .eyebrow {
+    width: auto;
+    font-size: 8px;
+  }
+  .technology-strip > .eyebrow br {
+    display: none;
+  }
+  .technology-list {
+    gap: 16px 20px;
+  }
+  .technology-list li {
+    font-size: 10px;
+  }
+  .technology-list svg {
+    width: 19px;
+    height: 19px;
+  }
+  .section-heading .eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+  .section-heading h2 {
+    font-size: 26px;
+    max-width: 340px;
+  }
+  .section-description {
+    font-size: 12px;
+    line-height: 1.7;
+    max-width: 340px;
+  }
+  .projects-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .featured-wrapper {
+    grid-column: auto;
+  }
+  .case-featured {
+    padding: 20px 17px;
+  }
+  .featured-badge {
+    margin: 7px 0 0;
+    width: max-content;
+  }
+  .case-category {
+    gap: 8px;
+  }
+  .case-category .eyebrow {
+    font-size: 6px;
+    letter-spacing: 1.5px;
+  }
+  .case-featured .case-title h3 {
+    font-size: 32px;
+  }
+  .case-tagline {
+    font-size: 13px;
+  }
+  .case-description,
+  .case-featured .case-description {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .tags > span {
+    font-size: 9px;
+    padding: 5px 7px;
+  }
+  .case-featured .case-visual > a {
+    transform: none;
+    aspect-ratio: 1.5;
+  }
+  .architecture-flow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 3px;
+  }
+  .architecture-flow li {
+    font-size: 9px;
+    gap: 6px;
+  }
+  .architecture-flow li > span {
+    font-size: 8px;
+  }
+  .case-featured .case-facts {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .case-featured .case-facts > div:first-child {
+    grid-column: 1/-1;
+  }
+  .case-featured .case-facts > div:nth-child(2) {
+    border: 0;
+    padding: 0;
+  }
+  .case-facts dt {
+    font-size: 10px;
+  }
+  .case-facts dd {
+    font-size: 10px;
+  }
+  .project-links {
+    padding-bottom: 15px;
+    gap: 12px;
+  }
+  .project-links .text-link {
+    font-size: 10px;
+    gap: 6px;
+    min-height: 34px;
+  }
+  .case-details > summary,
+  .case-compact .case-details > summary {
+    font-size: 11px;
+    min-height: 44px;
+    padding-top: 10px;
+  }
+  .case-compact {
+    padding: 20px 17px;
+  }
+  .case-compact .case-category .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.2px;
+  }
+  .case-compact .case-title h3 {
+    font-size: 28px;
+  }
+  .case-compact .project-symbol {
+    display: grid;
+  }
+  .case-compact .case-tagline {
+    font-size: 12px;
+  }
+  .case-compact .case-description {
+    font-size: 12px;
+  }
+  .case-compact .tags > span {
+    font-size: 9px;
+    padding: 4px 8px;
+  }
+  .case-compact .case-visual {
+    margin-top: 21px;
+  }
+  .case-compact .case-visual > a {
+    transform: none;
+    aspect-ratio: 1.55;
+  }
+  .case-compact .case-facts {
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    margin: 19px 0 15px;
+  }
+  .case-compact .case-facts > div:first-child {
+    grid-column: 1/-1;
+  }
+  .case-compact .case-facts > div:nth-child(3) {
+    border-left: 1px solid var(--border);
+    padding-left: 12px;
+  }
+  .case-compact .case-facts dd {
+    font-size: 10px;
+  }
+  .case-visual figcaption {
+    font-size: 7px;
+  }
+  .feature-list li {
+    font-size: 11px;
+  }
+  .query-example {
+    padding: 12px;
+  }
+  .query-example pre {
+    font-size: 8px;
+  }
+  .query-example input {
+    font-size: 9px;
+    padding: 9px;
+  }
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  .dashboard-panel {
+    padding: 24px 20px;
+  }
+  .compact-heading h2 {
+    font-size: 26px;
+    max-width: none;
+  }
+  .compact-heading .eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+  .compact-heading .section-description {
+    font-size: 11px;
+  }
+  .skill-accordion summary {
+    font-size: 13px;
+    min-height: 58px;
+  }
+  .skill-accordion p {
+    font-size: 12px;
+  }
+  .skill-accordion li {
+    font-size: 11px;
+  }
+  .journey-timeline {
+    margin-top: 30px;
+  }
+  .timeline-period {
+    font-size: 11px;
+  }
+  .education-entry h3 {
+    font-size: 17px;
+  }
+  .education-program,
+  .education-description {
+    font-size: 12px;
+  }
+  .education-icon {
+    font-size: 12px;
+  }
+  .education-location {
+    font-size: 11px;
+  }
+  .journey-next {
+    font-size: 12px;
+  }
+  .github-identity strong {
+    font-size: 14px;
+  }
+  .github-identity p {
+    font-size: 11px;
+  }
+  .github-note {
+    font-size: 11px;
+  }
+  .repository-list a {
+    padding: 15px 0;
+    gap: 12px;
+  }
+  .repository-list strong {
+    font-size: 13px;
+  }
+  .repository-list span {
+    font-size: 10px;
+  }
+  .github-profile-link {
+    font-size: 12px;
+    min-height: 35px;
+  }
+  .contact-panel > .eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+  .contact-panel h2 {
+    font-size: 44px;
+    max-width: 330px;
+    margin: 16px 0;
+    letter-spacing: -1.7px;
+  }
+  .contact-text {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+  .contact-panel > .status-badge {
+    font-size: 9px;
+    margin-top: 18px;
+  }
+  .contact-actions {
+    gap: 10px;
+    margin-top: 21px;
+  }
+  .contact-actions .button {
+    font-size: 11px;
+    min-height: 44px;
+    padding: 0 15px;
+  }
+  .contact-email {
+    font-size: 12px;
+    margin-top: 20px;
+  }
+  .contact-panel .social-links {
+    gap: 18px;
+    margin-top: 16px;
+  }
+  .social-links > a {
+    min-height: 40px;
+    min-width: 30px;
+  }
+  .contact-location {
+    font-size: 11px;
+  }
+  .contact-form-details > summary {
+    font-size: 11px;
+    min-height: 44px;
+  }
+  .contact-form-details label {
+    font-size: 12px;
+  }
+  .contact-form-details input,
+  .contact-form-details textarea {
+    padding: 12px;
+  }
+  .form-notice,
+  .form-status {
+    font-size: 11px;
+  }
+  .contact-form-details form > .button {
+    font-size: 12px;
+    min-height: 44px;
+  }
+  .site-footer {
+    padding: 20px 0 25px;
+    gap: 16px;
+  }
+  .site-footer > p {
+    font-size: 9px;
+    max-width: 250px;
+  }
+  .site-footer nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0;
+    gap: 10px;
+    font-size: 10px;
+  }
+  .back-to-top {
+    font-size: 7px;
+    gap: 6px;
+    letter-spacing: 0.4px;
+  }
+  .site-footer nav a {
+    padding: 10px 0;
+  }
+  .site-footer > p > span {
+    font-size: 8px;
+  }
+}
+@media (max-width: 380px) {
+  .brand {
+    font-size: 11px;
+    gap: 9px;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .header-actions > .button {
+    font-size: 8px;
+    padding: 0 7px;
+  }
+  .header-inner {
+    gap: 8px;
+  }
+  .hero-copy h1 {
+    font-size: 42px;
+  }
+  .hero-copy > .eyebrow {
+    font-size: 7px;
+    letter-spacing: 2.5px;
+  }
+  .hero-ctas {
+    gap: 8px;
+  }
+  .hero-ctas .button {
+    font-size: 9px;
+    padding: 0 10px;
+    gap: 6px;
+  }
+  .hero-meta {
+    font-size: 9px;
+    gap: 14px;
+  }
+  .hero-portrait {
+    width: 78%;
+    height: 330px;
+  }
+  .identity-panel {
+    width: 80%;
+    padding: 13px;
+  }
+  .orbital-system {
+    width: 48%;
+    margin-left: -7px;
+  }
+  .orb-label {
+    font-size: 5px;
+  }
+  .orb-icon {
+    width: 21px;
+    height: 21px;
+  }
+  .contact-panel h2 {
+    font-size: 40px;
+  }
+  .contact-actions .button {
+    padding: 0 11px;
+    font-size: 10px;
+  }
+  .contact-email {
+    font-size: 11px;
+  }
+  .featured-badge {
+    font-size: 6px;
+  }
+  .case-category .eyebrow {
+    font-size: 6px;
+    letter-spacing: 1.1px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .case-visual > a,
+  .case-featured .case-visual > a,
+  .case-compact .case-visual > a {
+    transform: none !important;
+  }
+  .technology-track {
+    transform: none;
+    width: auto;
+  }
+  .technology-window {
+    overflow: visible;
+    mask-image: none;
+  }
+  .technology-list {
+    flex-wrap: wrap;
+    gap: 15px 22px;
+  }
+  .technology-list[aria-hidden] {
+    display: none;
+  }
+  .hero-section .neural-canvas {
+    opacity: 0.8;
+  }
+}
+/* Keep the portrait unobstructed above the identity panel on small screens. */
+@media (max-width: 560px) {
+  .hero-portrait {
+    height: 460px;
+    width: 100%;
+    max-width: none;
+    margin: 32px 0 0;
+  }
+  .portrait-photo {
+    left: auto;
+    right: 0;
+    width: 75%;
+    height: 280px;
+    object-position: 50% 20%;
+  }
+  .portrait-arch {
+    left: 22%;
+    bottom: 170px;
+  }
+  .identity-panel {
+    width: 100%;
+    right: 0;
+    bottom: 0;
+    transform: none;
+    padding: 18px;
+  }
+  .identity-name {
+    max-width: none;
+    font-size: 22px;
+  }
+  .identity-panel > .eyebrow {
+    font-size: 7px;
+    max-width: 260px;
+  }
+  .identity-panel > span:not(.status-badge) {
+    font-size: 10px;
+  }
+  .identity-panel > .status-badge {
+    font-size: 8px;
+  }
+  .identity-panel blockquote {
+    font-size: 9px;
+  }
+  .orbital-system {
+    align-self: start;
+    width: 43%;
+    margin: 155px 0 0 -7px;
+    max-width: 220px;
+  }
+  .handwritten {
+    right: 5px;
+    top: 8px;
+  }
+  .hero-bottom {
+    margin-top: 8px;
+  }
+}
+@media (max-width: 768px) {
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+  }
+  .round-link,
+  .case-compact .round-link {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .social-links > a {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .project-links .text-link {
+    min-height: 44px;
+  }
+  .contact-email {
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+  }
+  .site-footer nav a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+@media (max-width: 560px) {
+  .orb-caption {
+    display: none;
+  }
+}
