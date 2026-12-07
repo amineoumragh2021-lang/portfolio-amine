@@ -59,35 +59,7 @@ export const portfolio = {
     },
   ],
   projects: [
-{
-  "name": "Gentleman Barber",
-  "category": "WEB / BUSINESS SHOWCASE",
-  "image": "/images/optimized/gentleman-barber.webp",
-  "imageOriginal": "/images/optimized/gentleman-barber.webp",
-  "description": "Site vitrine de démonstration pour un barber shop premium, avec catalogue de prestations, galerie et préparation de demandes de réservation WhatsApp.",
-  "technologies": [
-    "React",
-    "JavaScript",
-    "CSS",
-    "Vite"
-  ],
-  "features": [
-    "Design premium responsive",
-    "Catalogue de prestations",
-    "Galerie",
-    "Interface français / arabe",
-    "Demande de réservation WhatsApp (démo)"
-  ],
-  "github": "https://github.com/amineoumragh2021-lang/gentleman-barber",
-  "demo": "https://gentleman-barber-alpha.vercel.app/",
-  "id": "gentleman-barber",
-  "tagline": "Plus qu’une coupe, une vraie expérience.",
-  "icon": "frontend",
-  "color": "cyan",
-  "challenge": "Présenter les prestations d’un salon avec une identité premium.",
-  "solution": "Une interface responsive et un parcours de demande de réservation.",
-  "role": "Front-End Developer"
-},
+
     {
       name: "NovaSQL AI",
       category: "AI / Natural Language to SQL",
