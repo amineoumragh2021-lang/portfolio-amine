@@ -140,12 +140,12 @@ export default function HeroSection() {
             <motion.a
               whileHover={reduced ? undefined : { y: -2 }}
               className="button button-primary"
-              href="#work"
+              href="#devis"
             >
               {p.hero.primaryCta}
               <ArrowRight size={17} />
             </motion.a>
-            <a className="button button-secondary" href="#contact">
+            <a className="button button-secondary" href="#work">
               <MessageCircle size={17} />
               {p.hero.secondaryCta}
             </a>

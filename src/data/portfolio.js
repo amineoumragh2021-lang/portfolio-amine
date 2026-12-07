@@ -2,9 +2,9 @@
 export const portfolio = {
   name: "Amine Oumragh",
   initials: "AO",
-  role: "Full-Stack Developer & AI Enthusiast",
+  role: "Développeur Full-Stack freelance",
   intro:
-    "I build scalable web applications and explore how artificial intelligence can solve real-world problems, from natural language to data-driven products.",
+    "Je crée des sites web, boutiques en ligne et applications de gestion adaptés aux besoins de votre activité.",
   location: "Témara, Morocco",
   email: "amineoumragh2021@gmail.com",
   github: "https://github.com/amineoumragh2021-lang",
@@ -12,7 +12,7 @@ export const portfolio = {
   whatsapp: "https://wa.me/212652485627",
   cvUrl: "",
   profileImage: "/images/optimized/amine-profile.webp",
-  availability: "Open to internships and junior opportunities",
+  availability: "Disponible pour missions freelance, stages et emplois junior",
   about:
     "I am a fourth-year software development student with a strong interest in full-stack web development and artificial intelligence. I enjoy transforming ideas into useful, secure and intuitive digital products.",
   objective:
@@ -189,8 +189,12 @@ export const portfolio = {
       label: "About",
     },
     {
+      id: "services",
+      label: "Services",
+    },
+    {
       id: "work",
-      label: "Work",
+      label: "Projets",
     },
     {
       id: "stack",
@@ -206,12 +210,12 @@ export const portfolio = {
     },
   ],
   hero: {
-    eyebrow: "Software engineering student",
-    headingStart: "I engineer",
-    headingAccent: "intelligent",
-    headingEnd: "digital systems.",
-    primaryCta: "Explore selected work",
-    secondaryCta: "Start a conversation",
+    eyebrow: "Développement web · Maroc",
+    headingStart: "Je transforme",
+    headingAccent: "vos idées",
+    headingEnd: "en solutions digitales.",
+    primaryCta: "Demander un devis",
+    secondaryCta: "Mes réalisations",
     education: "EMSI · 4th Year",
     quote: "Better software for a brighter tomorrow.",
     orbitLabel: "AI · Ideas to impact",
@@ -283,7 +287,7 @@ export const portfolio = {
   contact: {
     eyebrow: "05 / Let’s build together",
     heading: "Have an ambitious idea?",
-    text: "I’m open to internships, junior opportunities and meaningful collaborations in full-stack development and artificial intelligence.",
+    text: "Contactez-moi pour votre projet web, une mission freelance, un stage ou une opportunité junior.",
     formToggle: "Prefer to write a message?",
     formNotice: "Opens your email app. You send the message there.",
     formSuccess:

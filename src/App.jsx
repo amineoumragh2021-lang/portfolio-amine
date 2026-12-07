@@ -1,5 +1,6 @@
 ﻿import { MotionConfig } from "framer-motion";
 import FloatingNavigation from "./components/FloatingNavigation";
+import FreelanceServices from "./components/FreelanceServices";
 import HeroSection from "./components/HeroSection";
 import TechnologyStrip from "./components/TechnologyStrip";
 import FeaturedProjects from "./components/FeaturedProjects";
@@ -19,6 +20,7 @@ export default function App() {
       <main id="main">
         <HeroSection />
         <TechnologyStrip />
+        <FreelanceServices />
         <FeaturedProjects />
         <div className="dashboard-grid page-width">
           <Reveal>
