@@ -1748,3 +1748,36 @@
     display: none;
   }
 }
+
+/* Compact freelance mobile layout; desktop unchanged. */
+@media (max-width: 560px) {
+ .site-header { padding: 8px 0 12px; }
+ .header-actions > .button[aria-disabled="true"] { display:none; }
+ .hero-section { padding-top: 72px; min-height: auto; }
+ .hero-grid { padding-top: 12px; }
+ .hero-copy h1 { font-size: clamp(30px, 8.4vw, 43px); line-height: 1.1; letter-spacing: -1.4px; }
+ .hero-copy > .eyebrow { margin-bottom: 10px; }
+ .hero-identity { margin-top: 12px; line-height: 1.5; }
+ .hero-intro { line-height: 1.6; }
+ .hero-ctas { margin-top: 14px; flex-wrap: wrap; }
+ .hero-ctas .button { min-height: 44px; font-size: 11px; }
+ .hero-meta { margin-top: 12px; flex-wrap: wrap; gap: 10px; }
+ .hero-portrait { height: 360px; margin-top: 20px; }
+ .portrait-photo { height: 205px; width: 68%; }
+ .portrait-arch { bottom: 145px; }
+ .identity-panel { padding: 12px; }
+ .identity-name { font-size: 18px; }
+ .orbital-system { width: 36%; margin-top: 100px; }
+ .handwritten { font-size: 13px; }
+ .technology-strip { padding: 14px; gap: 8px; }
+ .freelance-services { padding-block: 32px; }
+ .freelance-services h2 { font-size: 24px; }
+ .freelance-services > p { font-size: 14px; line-height: 1.6; }
+ .freelance-grid { gap: 10px; margin: 16px 0; }
+ .freelance-card,.freelance-form { padding: 16px; gap: 8px; }
+ .freelance-card h3 { font-size: 17px; }
+ .freelance-card p { font-size: 14px; }
+ .freelance-card strong { font-size: 23px; }
+ .freelance-card .button,.freelance-form .button { min-height: 44px; }
+ .freelance-form input,.freelance-form select,.freelance-form textarea { font-size:16px; }
+}
